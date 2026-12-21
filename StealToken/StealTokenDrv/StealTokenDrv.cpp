@@ -190,6 +190,16 @@ NTSTATUS DriverEntry(
 					// For Windows 11 24H2
 					g_TokenOffset = 0x248u;
 				}
+				else if (versionInfo.dwBuildNumber == 26200)
+				{
+					// For Windows 11 25H2
+					g_TokenOffset = 0x248u;
+				}
+				else if (versionInfo.dwBuildNumber == 26300)
+				{
+					// For Windows 11 26H2
+					g_TokenOffset = 0x248u;
+				}
 				else
 				{
 					ntstatus = STATUS_NOT_SUPPORTED;
