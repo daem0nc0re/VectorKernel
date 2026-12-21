@@ -200,6 +200,18 @@ NTSTATUS DriverEntry(
 					g_UniqueProcessIdOffset = 0x1D0u;
 					g_ActiveProcessLinksOffset = 0x1D8u;
 				}
+				else if (versionInfo.dwBuildNumber == 26200)
+				{
+					// For Windows 11 25H2
+					g_UniqueProcessIdOffset = 0x1D0u;
+					g_ActiveProcessLinksOffset = 0x1D8u;
+				}
+				else if (versionInfo.dwBuildNumber == 26300)
+				{
+					// For Windows 11 26H2
+					g_UniqueProcessIdOffset = 0x1D0u;
+					g_ActiveProcessLinksOffset = 0x1D8u;
+				}
 				else
 				{
 					ntstatus = STATUS_NOT_SUPPORTED;
