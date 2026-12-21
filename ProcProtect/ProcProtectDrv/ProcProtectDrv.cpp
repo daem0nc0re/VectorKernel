@@ -260,6 +260,20 @@ NTSTATUS DriverEntry(
 					g_SectionSignatureLevelOffset = 0x5F9u;
 					g_ProtectionOffset = 0x5FAu;
 				}
+				else if (versionInfo.dwBuildNumber == 26200)
+				{
+					// For Windows 11 25H2
+					g_SignatureLevelOffset = 0x5F8u;
+					g_SectionSignatureLevelOffset = 0x5F9u;
+					g_ProtectionOffset = 0x5FAu;
+				}
+				else if (versionInfo.dwBuildNumber == 26300)
+				{
+					// For Windows 11 26H2
+					g_SignatureLevelOffset = 0x5F8u;
+					g_SectionSignatureLevelOffset = 0x5F9u;
+					g_ProtectionOffset = 0x5FAu;
+				}
 				else
 				{
 					ntstatus = STATUS_NOT_SUPPORTED;
